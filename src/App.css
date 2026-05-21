@@ -1,0 +1,43 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+body {
+  background: #f4f6fb;
+}
+
+.movie-card {
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.movie-poster {
+  object-fit: cover;
+  aspect-ratio: 2 / 3;
+  min-height: 320px;
+}
+
+.movie-summary {
+  line-height: 1.6;
+  min-height: 4.5rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+}
+
+.navbar-brand {
+  letter-spacing: 0.03em;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+@media (max-width: 767px) {
+  .movie-poster {
+    min-height: 240px;
+  }
+}

@@ -1,0 +1,33 @@
+
+body{
+  background: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+  border-radius: 15px;
+}
+
+input{
+  height: 45px;
+}
+
+button{
+  height:43px;
+  font-weight: bold;
+}
+.btn-dark:hover{
+  background-color: transparent;
+  border:2px solid  #343a40;
+  color: #343a40;
+
+}
+.btn-warning:hover
+{
+  background-color: transparent;
+  border:1px solid  #ffc107;
+  color: #ffc107;
+}
+.nav-link:hover{
+  color: #ffc107;
+}
